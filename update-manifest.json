@@ -2,9 +2,9 @@
   "manifestVersion": 1,
   "deleteUnknownMods": true,
   "launcher": {
-    "version": "1.1.87",
-    "url": "https://github.com/Pasta0719/Piricraft/releases/download/launcher-v1.1.87/PiriCraft.exe",
-    "sha256": "A4AA7220B481D624CB22E19A6A3B44010D1ED12CFE97A24B1CECF13288C55F04",
+    "version": "1.1.88",
+    "url": "https://github.com/Pasta0719/Piricraft/releases/download/launcher-v1.1.88/PiriCraft.exe",
+    "sha256": "39EDEA1AF4FB2DAE268CA103E8C7A11C1F69821FB9DE779DA379DDF7DC9ED849",
     "size": 98716389
   },
   "files": [
@@ -95,9 +95,9 @@
     },
     {
       "path": "mods/piri-juggler-fabric-1.0.0.jar",
-      "sha256": "CCBB036F7BD616FE49305F0FE5B28471793E6A7302FD07B41E5EBE775E40A75C",
+      "sha256": "6107C2C4B8C584936D8B11E9D8E88D7FEAFCF8DC7AF21D3BA41525ADF1F6785F",
       "source": "embedded",
-      "resource": "PiriCraft.Mods.upload_ccbb036f7bd616fe.jar"
+      "resource": "PiriCraft.Mods.upload_6107c2c4b8c58493.jar"
     },
     {
       "path": "mods/piricraft-check-1.0.0.jar",
@@ -119,9 +119,9 @@
     }
   ],
   "checkServer": {
-    "url": "https://github.com/Pasta0719/Piricraft/releases/download/launcher-v1.1.87/PiricraftCheckServer-1.0.0.jar",
+    "sha256": "4275BE682D736B6A12000BDC957FAD7DFDA1393BEC3F3065CE56127996B6DF9D",
     "size": 21716,
-    "version": "1.1.87",
-    "sha256": "74E5D2CE7DA528AAB972B539F83EFC69F2AA2F145FA9B72321282CCC48DCC967"
+    "url": "https://github.com/Pasta0719/Piricraft/releases/download/launcher-v1.1.88/PiricraftCheckServer-1.0.0.jar",
+    "version": "1.1.88"
   }
 }

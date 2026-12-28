@@ -2,9 +2,9 @@
   "manifestVersion": 1,
   "deleteUnknownMods": true,
   "launcher": {
-    "version": "1.1.88",
-    "url": "https://github.com/Pasta0719/Piricraft/releases/download/launcher-v1.1.88/PiriCraft.exe",
-    "sha256": "39EDEA1AF4FB2DAE268CA103E8C7A11C1F69821FB9DE779DA379DDF7DC9ED849",
+    "version": "1.1.89",
+    "url": "https://github.com/Pasta0719/Piricraft/releases/download/launcher-v1.1.89/PiriCraft.exe",
+    "sha256": "793BD4C79969F68400E5532EA58A54EC0230734222004B92826C7F947BCB1CCA",
     "size": 98716389
   },
   "files": [
@@ -119,9 +119,9 @@
     }
   ],
   "checkServer": {
-    "sha256": "4275BE682D736B6A12000BDC957FAD7DFDA1393BEC3F3065CE56127996B6DF9D",
     "size": 21716,
-    "url": "https://github.com/Pasta0719/Piricraft/releases/download/launcher-v1.1.88/PiricraftCheckServer-1.0.0.jar",
-    "version": "1.1.88"
+    "sha256": "318B4A2E50F95061A88B7D18532E6CD4D34D4AB9584D1C80252E00F03E38060C",
+    "url": "https://github.com/Pasta0719/Piricraft/releases/download/launcher-v1.1.89/PiricraftCheckServer-1.0.0.jar",
+    "version": "1.1.89"
   }
 }
